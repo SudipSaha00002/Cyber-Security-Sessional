@@ -21,6 +21,9 @@ image_comparison.png
 received_file.*
 test_dummy_file.dat
 
+# Large binary exceeding GitHub's 100 MB limit (~129 MB)
+sca_online/server_linux
+
 # IDE / Editor
 .vscode/
 .idea/
